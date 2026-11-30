@@ -1,7 +1,7 @@
 window.SPEND_DATA = {
- "generated_at": "2026-11-28T06:25",
+ "generated_at": "2026-11-30T06:48",
  "since": "2025-09-01",
- "until": "2026-11-28",
+ "until": "2026-11-30",
  "clients": {
   "baloto": {
    "name": "Baloto",
@@ -98,8 +98,8 @@ window.SPEND_DATA = {
    "foreign_currency": {},
    "fechas": {
     "meta": "2026-11-27",
-    "tiktok": "2026-11-28",
-    "google": "2026-11-28"
+    "tiktok": "2026-11-30",
+    "google": "2026-11-30"
    },
    "spend": {
     "2025-09": {
@@ -169,8 +169,8 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 93323823.0,
-     "tiktok": 62351315.66,
-     "google": 66811796.93
+     "tiktok": 68208011.02,
+     "google": 71790579.29
     }
    },
    "campaigns": {
@@ -1455,13 +1455,13 @@ window.SPEND_DATA = {
       "google",
       "23771945181",
       "adcom_baloto_gg_awa_search_category_trafico_awa_googleads",
-      39095607.94
+      42243707.75
      ],
      [
       "tiktok",
       "1856779037881585",
       "adcom_baloto_tiktok_acq_conversion-registros",
-      37512792.78
+      40431464.94
      ],
      [
       "meta",
@@ -1470,16 +1470,16 @@ window.SPEND_DATA = {
       25432140.0
      ],
      [
+      "google",
+      "23767709733",
+      "adcom_baloto_gg_awa_search_competencia_trafico_awa_googleads",
+      17895816.43
+     ],
+     [
       "meta",
       "120237089274450680",
       "adcom_miloto_fb_ret_conversion-rmkt-ret_acumulado",
       17307315.0
-     ],
-     [
-      "google",
-      "23767709733",
-      "adcom_baloto_gg_awa_search_competencia_trafico_awa_googleads",
-      16727177.64
      ],
      [
       "meta",
@@ -1491,7 +1491,7 @@ window.SPEND_DATA = {
       "google",
       "23555995864",
       "adcom_baloto_gg_traf_pmax_trafico_traf_googleads",
-      10989011.35
+      11651055.11
      ],
      [
       "meta",
@@ -1503,19 +1503,19 @@ window.SPEND_DATA = {
       "tiktok",
       "1879410124717122",
       "adcom_baloto_tiktok_ret_conversion-rmkt-ret_acumulado",
-      8219362.53
+      8948836.07
      ],
      [
       "tiktok",
       "1868190541111394",
       "adcom_miloto_tiktok_ret_conversion-rmkt-ret_miloto",
-      7558820.18
+      8342507.08
      ],
      [
       "tiktok",
       "1882112113088705",
       "adcom_baloto_tiktok_awa_reachandfreq_nov",
-      5433212.18
+      6524245.78
      ],
      [
       "meta",
@@ -1539,7 +1539,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1878953146799489",
       "adcom_baloto_tiktok_act_conversion_promocional-italia_2",
-      3627127.99
+      3960957.15
      ],
      [
       "meta",
@@ -1663,7 +1663,7 @@ window.SPEND_DATA = {
    "foreign_currency": {},
    "fechas": {
     "meta": "2026-11-27",
-    "tiktok": "2026-11-28"
+    "tiktok": "2026-11-30"
    },
    "spend": {
     "2025-09": {
@@ -1711,7 +1711,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 12675.56,
-     "tiktok": 3363.69
+     "tiktok": 3661.91
     }
    },
    "campaigns": {
@@ -1823,16 +1823,16 @@ window.SPEND_DATA = {
       2791.19
      ],
      [
+      "tiktok",
+      "1876337946720449",
+      "adcom_megaloto_tt_conv_tiktok_cons-tiktok",
+      1531.91
+     ],
+     [
       "meta",
       "120248282625860656",
       "adcom_megaloto_fb_conv_meta_nuevos",
       1457.06
-     ],
-     [
-      "tiktok",
-      "1876337946720449",
-      "adcom_megaloto_tt_conv_tiktok_cons-tiktok",
-      1416.26
      ],
      [
       "meta",
@@ -1844,7 +1844,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1881117051894977",
       "adcom_megaloto_tt_conv_tiktok_conversion",
-      1233.21
+      1348.76
      ],
      [
       "meta",
@@ -1856,7 +1856,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1881117047068993",
       "adcom_megaloto_tt_awa_tiktok_video-views-awa",
-      714.22
+      781.24
      ],
      [
       "meta",
@@ -1922,7 +1922,7 @@ window.SPEND_DATA = {
    "foreign_currency": {},
    "fechas": {
     "meta": "2026-11-27",
-    "google": "2026-11-28"
+    "google": "2026-11-30"
    },
    "spend": {
     "2025-09": {
@@ -1969,7 +1969,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 15651933.0,
-     "google": 2673525.17
+     "google": 2753183.09
     }
    },
    "campaigns": {
@@ -2330,7 +2330,7 @@ window.SPEND_DATA = {
       "google",
       "24454543402",
       "adcom_ris_gg_acq_search_solicitud-credito",
-      2152211.0
+      2191507.0
      ],
      [
       "meta",
@@ -2342,7 +2342,7 @@ window.SPEND_DATA = {
       "google",
       "24469456462",
       "adcom_ris_gg_acq_dgen_gmail_solicitud-credito",
-      521314.17
+      561676.09
      ]
     ]
    }
@@ -2396,7 +2396,7 @@ window.SPEND_DATA = {
    "foreign_currency": {},
    "fechas": {
     "meta": "2026-11-27",
-    "google": "2026-11-28"
+    "google": "2026-11-30"
    },
    "spend": {
     "2025-10": {
@@ -2452,7 +2452,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 3005751.0,
-     "google": 1355634.84
+     "google": 1467083.32
     }
    },
    "campaigns": {
@@ -2901,7 +2901,7 @@ window.SPEND_DATA = {
       "google",
       "23229352285",
       "adcom_lasalle_gg_conv_search_campaña-general-institucional",
-      1355634.84
+      1467083.32
      ],
      [
       "meta",
@@ -2976,7 +2976,7 @@ window.SPEND_DATA = {
    "foreign_currency": {},
    "fechas": {
     "meta": "2026-11-27",
-    "google": "2026-11-28"
+    "google": "2026-11-30"
    },
    "spend": {
     "2025-09": {
@@ -3037,7 +3037,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 3080040.0,
-     "google": 7284912.46
+     "google": 8385683.57
     }
    },
    "campaigns": {
@@ -8078,19 +8078,19 @@ window.SPEND_DATA = {
       "google",
       "24391969822",
       "1.46 Licenciatura en Lenguas Extranjeras",
-      390242.42
+      450335.65
      ],
      [
       "google",
       "24386034152",
       "1.48 Maestría en Derecho",
-      365005.16
+      441493.16
      ],
      [
       "google",
       "24380696553",
       "1.47 Especialización en Educación para Profesionales de la Salud",
-      361446.63
+      422948.63
      ],
      [
       "meta",
@@ -8129,16 +8129,124 @@ window.SPEND_DATA = {
       238722.0
      ],
      [
+      "google",
+      "22399044850",
+      "1.19 Maestría Marketing digital",
+      238061.48
+     ],
+     [
       "meta",
       "120213973594440332",
       "1.4. Educación_Carrusel_Meta_UPB Virtual",
       234433.0
      ],
      [
+      "google",
+      "15558399594",
+      "1.31. Especialización en Seguridad Infomática",
+      220293.54
+     ],
+     [
       "meta",
       "120254866291280332",
       "1.9.10 MarketingDigital_Carrusel_Meta_UPB Virtual - Nivelación 24-11",
       217627.0
+     ],
+     [
+      "google",
+      "21481906459",
+      "1.36 Especializacion en Legislación Tributaria",
+      212665.62
+     ],
+     [
+      "google",
+      "15558399591",
+      "1.27. Especialización en Gestión de Sostenibilidad",
+      212596.27
+     ],
+     [
+      "google",
+      "21080384394",
+      "1.38 Especialización en Gestión Humana",
+      211537.43
+     ],
+     [
+      "google",
+      "22377784935",
+      "1.29 Maestría energías renovables para la transición energética",
+      210746.2
+     ],
+     [
+      "google",
+      "22373990109",
+      "1.32 Maestría Ciencia de Datos",
+      208914.3
+     ],
+     [
+      "google",
+      "12691832858",
+      "1.22 Maestría en Educación",
+      208773.57
+     ],
+     [
+      "google",
+      "12658138751",
+      "1.151 Especialización Comunicación y Periodismo Digital",
+      206790.06
+     ],
+     [
+      "google",
+      "22398922303",
+      "1.18 Maestría Diseño",
+      205857.02
+     ],
+     [
+      "google",
+      "21481906462",
+      "1.37 Especializacion en Derecho de Familia, Infancia y Adolecencia 2025",
+      205592.19
+     ],
+     [
+      "google",
+      "21640866712",
+      "1.15 Especialización en Finanzas",
+      205566.77
+     ],
+     [
+      "google",
+      "12691949678",
+      "1.28 Maestría en Sostenibilidad",
+      204336.28
+     ],
+     [
+      "google",
+      "23731036056",
+      "1.12 Especialización en Gerencia de proyectos",
+      203125.32
+     ],
+     [
+      "google",
+      "12645612195",
+      "1.24 Maestría en Literatura",
+      201868.02
+     ],
+     [
+      "google",
+      "21417129080",
+      "1.40 Pregrado en Ingenieria de Software",
+      201153.45
+     ],
+     [
+      "google",
+      "12645808065",
+      "1.16 Especialización en Gestión Estratégica de la Comunicación",
+      200484.79
+     ],
+     [
+      "google",
+      "12645316481",
+      "1.26 Especialización en Preservación y Conservación de los Recursos Naturales 2025",
+      200318.35
      ],
      [
       "meta",
@@ -8148,69 +8256,75 @@ window.SPEND_DATA = {
      ],
      [
       "google",
-      "15558399594",
-      "1.31. Especialización en Seguridad Infomática",
-      188696.62
+      "21080384397",
+      "1.34 Especialización en Gobierno Territorio y Desarrollo",
+      198071.75
      ],
      [
       "google",
-      "22399044850",
-      "1.19 Maestría Marketing digital",
-      188382.49
+      "12691008426",
+      "1.21 Maestría en Ciencias Naturales y Matemática",
+      197950.49
      ],
      [
       "google",
-      "12658138751",
-      "1.151 Especialización Comunicación y Periodismo Digital",
-      179487.06
+      "21489280780",
+      "1.42 Pregrado en Administración de Empresas",
+      197855.17
      ],
      [
       "google",
-      "22377784935",
-      "1.29 Maestría energías renovables para la transición energética",
-      179478.2
+      "12644956684",
+      "1.33 Maestría Innovación Social y Territorio",
+      197547.94
      ],
      [
       "google",
-      "15558399591",
-      "1.27. Especialización en Gestión de Sostenibilidad",
-      178210.35
+      "21481906456",
+      "1.35  Especializacion en Derecho Procesal",
+      196181.41
      ],
      [
       "google",
-      "21481906459",
-      "1.36 Especializacion en Legislación Tributaria",
-      177705.0
-     ],
-     [
-      "google",
-      "21640866712",
-      "1.15 Especialización en Finanzas",
-      177430.32
-     ],
-     [
-      "google",
-      "22373990109",
-      "1.32 Maestría Ciencia de Datos",
-      176461.72
-     ],
-     [
-      "google",
-      "22365562513",
-      "1.23 Maestría en Innovación Educativa",
-      174862.13
+      "23174653427",
+      "1.45 Licenciatura en Literatura y Lengua Castellana",
+      194477.78
      ],
      [
       "google",
       "22380311486",
       "1.25 Maestría Filosofía",
-      174849.6
+      193843.88
      ],
      [
       "google",
-      "23731036056",
-      "1.12 Especialización en Gerencia de proyectos",
-      174407.94
+      "23736231542",
+      "1.39 Maestria en Gestión Humana para organizaciones saludables",
+      188883.12
+     ],
+     [
+      "google",
+      "21585600939",
+      "1.41 Tecnologia en Animación",
+      181791.94
+     ],
+     [
+      "google",
+      "12691787957",
+      "1.17 Maestría Comunicación Digital",
+      180210.35
+     ],
+     [
+      "google",
+      "22399009627",
+      "1.43 Pregrado Publicidad y Marketing digital",
+      178892.85
+     ],
+     [
+      "google",
+      "22365562513",
+      "1.23 Maestría en Innovación Educativa",
+      178457.13
      ],
      [
       "google",
@@ -8226,69 +8340,15 @@ window.SPEND_DATA = {
      ],
      [
       "google",
-      "12691949678",
-      "1.28 Maestría en Sostenibilidad",
-      172245.22
-     ],
-     [
-      "google",
-      "12644956684",
-      "1.33 Maestría Innovación Social y Territorio",
-      171769.27
-     ],
-     [
-      "google",
-      "22398922303",
-      "1.18 Maestría Diseño",
-      171590.62
-     ],
-     [
-      "google",
-      "12645316481",
-      "1.26 Especialización en Preservación y Conservación de los Recursos Naturales 2025",
-      171257.83
-     ],
-     [
-      "google",
-      "21417129080",
-      "1.40 Pregrado en Ingenieria de Software",
-      171045.39
-     ],
-     [
-      "google",
-      "21080384394",
-      "1.38 Especialización en Gestión Humana",
-      171008.43
-     ],
-     [
-      "google",
-      "12691787957",
-      "1.17 Maestría Comunicación Digital",
-      170054.31
-     ],
-     [
-      "google",
-      "21080384397",
-      "1.34 Especialización en Gobierno Territorio y Desarrollo",
-      170033.06
-     ],
-     [
-      "google",
-      "21585600939",
-      "1.41 Tecnologia en Animación",
-      170019.6
+      "12657964231",
+      "1. Campaña General UPB Virtual",
+      172869.6
      ],
      [
       "google",
       "21585600405",
       "1.14  MBA en Administración",
       169701.06
-     ],
-     [
-      "google",
-      "12657964231",
-      "1. Campaña General UPB Virtual",
-      169520.31
      ],
      [
       "google",
@@ -8301,66 +8361,6 @@ window.SPEND_DATA = {
       "12645050540",
       "1.30 Especialización en Gerencia de Tecnologías de Información",
       168838.82
-     ],
-     [
-      "google",
-      "12645808065",
-      "1.16 Especialización en Gestión Estratégica de la Comunicación",
-      168341.89
-     ],
-     [
-      "google",
-      "12645612195",
-      "1.24 Maestría en Literatura",
-      168064.19
-     ],
-     [
-      "google",
-      "12691832858",
-      "1.22 Maestría en Educación",
-      166228.57
-     ],
-     [
-      "google",
-      "21481906462",
-      "1.37 Especializacion en Derecho de Familia, Infancia y Adolecencia 2025",
-      165923.38
-     ],
-     [
-      "google",
-      "21489280780",
-      "1.42 Pregrado en Administración de Empresas",
-      165098.17
-     ],
-     [
-      "google",
-      "23174653427",
-      "1.45 Licenciatura en Literatura y Lengua Castellana",
-      163636.08
-     ],
-     [
-      "google",
-      "21481906456",
-      "1.35  Especializacion en Derecho Procesal",
-      162001.41
-     ],
-     [
-      "google",
-      "12691008426",
-      "1.21 Maestría en Ciencias Naturales y Matemática",
-      161318.49
-     ],
-     [
-      "google",
-      "23736231542",
-      "1.39 Maestria en Gestión Humana para organizaciones saludables",
-      160110.46
-     ],
-     [
-      "google",
-      "22399009627",
-      "1.43 Pregrado Publicidad y Marketing digital",
-      153788.08
      ],
      [
       "meta",
@@ -8509,8 +8509,8 @@ window.SPEND_DATA = {
    "foreign_currency": {},
    "fechas": {
     "meta": "2026-11-27",
-    "google": "2026-11-28",
-    "tiktok": "2026-11-28"
+    "google": "2026-11-30",
+    "tiktok": "2026-11-30"
    },
    "spend": {
     "2025-09": {
@@ -8583,8 +8583,8 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 28280942.0,
-     "google": 45131793.8,
-     "tiktok": 1217721.09
+     "google": 48136703.6,
+     "tiktok": 1370031.99
     }
    },
    "campaigns": {
@@ -10707,7 +10707,7 @@ window.SPEND_DATA = {
       "google",
       "21334639191",
       "adcom_ucorpas_gg_acq_search_pregrado-medicina-2027-1",
-      20727949.55
+      21431508.77
      ],
      [
       "meta",
@@ -10725,13 +10725,19 @@ window.SPEND_DATA = {
       "google",
       "20856311018",
       "adcom_ucorpas_gg_acq_search_pregrado-enfermeria-2027-1",
-      4377379.19
+      4864416.57
      ],
      [
       "meta",
       "120251120987530043",
       "adcom_ucorpas_fb_acq_landing_meta_general-posgrados-2027-1",
       4132412.0
+     ],
+     [
+      "google",
+      "24395778478",
+      "adcom_ucorpas_gg_acq_search_general_pregrados-2027-1",
+      3009602.88
      ],
      [
       "meta",
@@ -10741,39 +10747,39 @@ window.SPEND_DATA = {
      ],
      [
       "google",
-      "24395778478",
-      "adcom_ucorpas_gg_acq_search_general_pregrados-2027-1",
-      2982043.15
-     ],
-     [
-      "google",
       "20856311024",
       "adcom_ucorpas_gg_acq_search_pregrado-lic-lenguas-extranjeras-2027-1",
-      2101145.39
-     ],
-     [
-      "google",
-      "24384621003",
-      "adcom_ucorpas_gg_acq_search_general_posgrados-2027-1",
-      1898159.84
+      2367937.68
      ],
      [
       "google",
       "20856311021",
       "adcom_ucorpas_gg_acq_search_pregrado-musica-2027-1",
-      1724238.79
+      1998183.04
+     ],
+     [
+      "google",
+      "24384621003",
+      "adcom_ucorpas_gg_acq_search_general_posgrados-2027-1",
+      1954054.84
      ],
      [
       "google",
       "20987124610",
       "adcom_ucorpas_gg_acq_search_premedico-2027-1",
-      1685372.68
+      1940321.8
      ],
      [
       "google",
       "23082082315",
       "adcom_ucorpas_gg_acq_search_posgrado-especializacion-tafv-2027-1",
-      1462781.74
+      1711441.74
+     ],
+     [
+      "google",
+      "20856311039",
+      "adcom_ucorpas_gg_acq_search_posgrado-maestria-salud-publica-2027-1",
+      1510568.46
      ],
      [
       "meta",
@@ -10785,31 +10791,25 @@ window.SPEND_DATA = {
       "google",
       "23081057941",
       "adcom_ucorpas_gg_acq_search_posgrado-maestria-educacion-para-la-salud-2027-1",
-      1275281.84
+      1403267.84
      ],
      [
       "google",
-      "20856311039",
-      "adcom_ucorpas_gg_acq_search_posgrado-maestria-salud-publica-2027-1",
-      1269988.14
+      "24454910628",
+      "adcom_ucorpas_gg_acq_search_posgrado-maestria-epidemiologia-2027-1",
+      1315046.97
+     ],
+     [
+      "google",
+      "20856311027",
+      "adcom_ucorpas_gg_acq_search_posgrado-especializacion-epidemiologia-2027-1",
+      1256883.75
      ],
      [
       "meta",
       "120251387069350043",
       "adcom_ucorpas_fb_acq_landing_meta_pregrado-enfermeria-2027-1",
       1188856.0
-     ],
-     [
-      "google",
-      "24454910628",
-      "adcom_ucorpas_gg_acq_search_posgrado-maestria-epidemiologia-2027-1",
-      1164042.97
-     ],
-     [
-      "google",
-      "20856311027",
-      "adcom_ucorpas_gg_acq_search_posgrado-especializacion-epidemiologia-2027-1",
-      1120721.05
      ],
      [
       "meta",
@@ -10821,7 +10821,7 @@ window.SPEND_DATA = {
       "google",
       "20856311030",
       "adcom_ucorpas_gg_acq_search_posgrado-especializacion-sgca-2027-1",
-      782444.68
+      800283.47
      ],
      [
       "google",
@@ -10837,15 +10837,15 @@ window.SPEND_DATA = {
      ],
      [
       "tiktok",
-      "1881022267537953",
-      "adcom_ucorpas_tt_awa_tiktok_branding-pregrados-2027-1",
-      608874.35
+      "1881022256216081",
+      "adcom_ucorpas_tt_awa_tiktok_branding-posgrados-2027-1",
+      685197.67
      ],
      [
       "tiktok",
-      "1881022256216081",
-      "adcom_ucorpas_tt_awa_tiktok_branding-posgrados-2027-1",
-      608846.74
+      "1881022267537953",
+      "adcom_ucorpas_tt_awa_tiktok_branding-pregrados-2027-1",
+      684834.32
      ],
      [
       "meta",
@@ -10875,7 +10875,7 @@ window.SPEND_DATA = {
       "google",
       "22845714416",
       "adcom_ucorpas_gg_acq_search_posgrado-mba-2027-1",
-      509103.7
+      521332.7
      ],
      [
       "meta",
@@ -10941,7 +10941,7 @@ window.SPEND_DATA = {
       "google",
       "24013578608",
       "adcom_ucorpas_gg_acq_search_posgrado-maestria-saludfamiliarycomunitaria-2027-1",
-      106489.0
+      107201.0
      ],
      [
       "meta",
