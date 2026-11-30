@@ -1,5 +1,5 @@
 window.SPEND_DATA = {
- "generated_at": "2026-11-30T06:48",
+ "generated_at": "2026-11-30T07:31",
  "since": "2025-09-01",
  "until": "2026-11-30",
  "clients": {
@@ -169,8 +169,8 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 93323823.0,
-     "tiktok": 68208011.02,
-     "google": 71790579.29
+     "tiktok": 68260574.41,
+     "google": 71845253.81
     }
    },
    "campaigns": {
@@ -1455,13 +1455,13 @@ window.SPEND_DATA = {
       "google",
       "23771945181",
       "adcom_baloto_gg_awa_search_category_trafico_awa_googleads",
-      42243707.75
+      42278098.37
      ],
      [
       "tiktok",
       "1856779037881585",
       "adcom_baloto_tiktok_acq_conversion-registros",
-      40431464.94
+      40457184.03
      ],
      [
       "meta",
@@ -1473,7 +1473,7 @@ window.SPEND_DATA = {
       "google",
       "23767709733",
       "adcom_baloto_gg_awa_search_competencia_trafico_awa_googleads",
-      17895816.43
+      17910675.43
      ],
      [
       "meta",
@@ -1491,7 +1491,7 @@ window.SPEND_DATA = {
       "google",
       "23555995864",
       "adcom_baloto_gg_traf_pmax_trafico_traf_googleads",
-      11651055.11
+      11656480.01
      ],
      [
       "meta",
@@ -1503,19 +1503,19 @@ window.SPEND_DATA = {
       "tiktok",
       "1879410124717122",
       "adcom_baloto_tiktok_ret_conversion-rmkt-ret_acumulado",
-      8948836.07
+      8955809.94
      ],
      [
       "tiktok",
       "1868190541111394",
       "adcom_miloto_tiktok_ret_conversion-rmkt-ret_miloto",
-      8342507.08
+      8351233.11
      ],
      [
       "tiktok",
       "1882112113088705",
       "adcom_baloto_tiktok_awa_reachandfreq_nov",
-      6524245.78
+      6532291.11
      ],
      [
       "meta",
@@ -1539,7 +1539,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1878953146799489",
       "adcom_baloto_tiktok_act_conversion_promocional-italia_2",
-      3960957.15
+      3964056.22
      ],
      [
       "meta",
@@ -1711,7 +1711,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 12675.56,
-     "tiktok": 3661.91
+     "tiktok": 3665.44
     }
    },
    "campaigns": {
@@ -1826,7 +1826,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1876337946720449",
       "adcom_megaloto_tt_conv_tiktok_cons-tiktok",
-      1531.91
+      1533.01
      ],
      [
       "meta",
@@ -1844,7 +1844,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1881117051894977",
       "adcom_megaloto_tt_conv_tiktok_conversion",
-      1348.76
+      1350.46
      ],
      [
       "meta",
@@ -1856,7 +1856,7 @@ window.SPEND_DATA = {
       "tiktok",
       "1881117047068993",
       "adcom_megaloto_tt_awa_tiktok_video-views-awa",
-      781.24
+      781.97
      ],
      [
       "meta",
@@ -1969,7 +1969,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 15651933.0,
-     "google": 2753183.09
+     "google": 2755406.28
     }
    },
    "campaigns": {
@@ -2330,7 +2330,7 @@ window.SPEND_DATA = {
       "google",
       "24454543402",
       "adcom_ris_gg_acq_search_solicitud-credito",
-      2191507.0
+      2192359.0
      ],
      [
       "meta",
@@ -2342,7 +2342,7 @@ window.SPEND_DATA = {
       "google",
       "24469456462",
       "adcom_ris_gg_acq_dgen_gmail_solicitud-credito",
-      561676.09
+      563047.28
      ]
     ]
    }
@@ -2452,7 +2452,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 3005751.0,
-     "google": 1467083.32
+     "google": 1475947.68
     }
    },
    "campaigns": {
@@ -2901,7 +2901,7 @@ window.SPEND_DATA = {
       "google",
       "23229352285",
       "adcom_lasalle_gg_conv_search_campaña-general-institucional",
-      1467083.32
+      1475947.68
      ],
      [
       "meta",
@@ -3037,7 +3037,7 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 3080040.0,
-     "google": 8385683.57
+     "google": 8400164.37
     }
    },
    "campaigns": {
@@ -8078,7 +8078,7 @@ window.SPEND_DATA = {
       "google",
       "24391969822",
       "1.46 Licenciatura en Lenguas Extranjeras",
-      450335.65
+      450765.65
      ],
      [
       "google",
@@ -8144,7 +8144,7 @@ window.SPEND_DATA = {
       "google",
       "15558399594",
       "1.31. Especialización en Seguridad Infomática",
-      220293.54
+      220514.54
      ],
      [
       "meta",
@@ -8168,19 +8168,19 @@ window.SPEND_DATA = {
       "google",
       "21080384394",
       "1.38 Especialización en Gestión Humana",
-      211537.43
+      212454.43
      ],
      [
       "google",
       "22377784935",
       "1.29 Maestría energías renovables para la transición energética",
-      210746.2
+      211738.2
      ],
      [
       "google",
       "22373990109",
       "1.32 Maestría Ciencia de Datos",
-      208914.3
+      210880.3
      ],
      [
       "google",
@@ -8190,15 +8190,15 @@ window.SPEND_DATA = {
      ],
      [
       "google",
-      "12658138751",
-      "1.151 Especialización Comunicación y Periodismo Digital",
-      206790.06
+      "22398922303",
+      "1.18 Maestría Diseño",
+      207049.02
      ],
      [
       "google",
-      "22398922303",
-      "1.18 Maestría Diseño",
-      205857.02
+      "12658138751",
+      "1.151 Especialización Comunicación y Periodismo Digital",
+      206790.06
      ],
      [
       "google",
@@ -8220,21 +8220,27 @@ window.SPEND_DATA = {
      ],
      [
       "google",
+      "12644956684",
+      "1.33 Maestría Innovación Social y Territorio",
+      203920.94
+     ],
+     [
+      "google",
       "23731036056",
       "1.12 Especialización en Gerencia de proyectos",
       203125.32
      ],
      [
       "google",
-      "12645612195",
-      "1.24 Maestría en Literatura",
-      201868.02
+      "21417129080",
+      "1.40 Pregrado en Ingenieria de Software",
+      201920.25
      ],
      [
       "google",
-      "21417129080",
-      "1.40 Pregrado en Ingenieria de Software",
-      201153.45
+      "12645612195",
+      "1.24 Maestría en Literatura",
+      201868.02
      ],
      [
       "google",
@@ -8249,16 +8255,16 @@ window.SPEND_DATA = {
       200318.35
      ],
      [
+      "google",
+      "21080384397",
+      "1.34 Especialización en Gobierno Territorio y Desarrollo",
+      199694.75
+     ],
+     [
       "meta",
       "120254073366310332",
       "2.3 Especializacion Educacion para profesionales de la salud_Carrusel_Meta_UPB Virtual",
       199578.0
-     ],
-     [
-      "google",
-      "21080384397",
-      "1.34 Especialización en Gobierno Territorio y Desarrollo",
-      198071.75
      ],
      [
       "google",
@@ -8271,12 +8277,6 @@ window.SPEND_DATA = {
       "21489280780",
       "1.42 Pregrado en Administración de Empresas",
       197855.17
-     ],
-     [
-      "google",
-      "12644956684",
-      "1.33 Maestría Innovación Social y Territorio",
-      197547.94
      ],
      [
       "google",
@@ -8583,8 +8583,8 @@ window.SPEND_DATA = {
     },
     "2026-11": {
      "meta": 28280942.0,
-     "google": 48136703.6,
-     "tiktok": 1370031.99
+     "google": 48170613.6,
+     "tiktok": 1371213.42
     }
    },
    "campaigns": {
@@ -10707,7 +10707,7 @@ window.SPEND_DATA = {
       "google",
       "21334639191",
       "adcom_ucorpas_gg_acq_search_pregrado-medicina-2027-1",
-      21431508.77
+      21438153.77
      ],
      [
       "meta",
@@ -10737,7 +10737,7 @@ window.SPEND_DATA = {
       "google",
       "24395778478",
       "adcom_ucorpas_gg_acq_search_general_pregrados-2027-1",
-      3009602.88
+      3011622.88
      ],
      [
       "meta",
@@ -10755,7 +10755,7 @@ window.SPEND_DATA = {
       "google",
       "20856311021",
       "adcom_ucorpas_gg_acq_search_pregrado-musica-2027-1",
-      1998183.04
+      2000052.04
      ],
      [
       "google",
@@ -10767,7 +10767,7 @@ window.SPEND_DATA = {
       "google",
       "20987124610",
       "adcom_ucorpas_gg_acq_search_premedico-2027-1",
-      1940321.8
+      1944919.8
      ],
      [
       "google",
@@ -10791,7 +10791,7 @@ window.SPEND_DATA = {
       "google",
       "23081057941",
       "adcom_ucorpas_gg_acq_search_posgrado-maestria-educacion-para-la-salud-2027-1",
-      1403267.84
+      1422045.84
      ],
      [
       "google",
@@ -10839,13 +10839,13 @@ window.SPEND_DATA = {
       "tiktok",
       "1881022256216081",
       "adcom_ucorpas_tt_awa_tiktok_branding-posgrados-2027-1",
-      685197.67
+      685801.3
      ],
      [
       "tiktok",
       "1881022267537953",
       "adcom_ucorpas_tt_awa_tiktok_branding-pregrados-2027-1",
-      684834.32
+      685412.12
      ],
      [
       "meta",
