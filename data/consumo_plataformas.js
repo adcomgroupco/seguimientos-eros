@@ -1,5 +1,5 @@
 window.SPEND_DATA = {
- "generated_at": "2026-12-03T08:20",
+ "generated_at": "2026-12-03T08:34",
  "since": "2025-09-01",
  "until": "2026-12-03",
  "clients": {
@@ -171,8 +171,8 @@ window.SPEND_DATA = {
      "google": 71874294.08
     },
     "2026-12": {
-     "meta": 6652362.0,
-     "tiktok": 4764054.06
+     "meta": 6656185.0,
+     "tiktok": 4781057.45
     }
    },
    "campaigns": {
@@ -1573,43 +1573,43 @@ window.SPEND_DATA = {
       "meta",
       "120237089274450680",
       "adcom_miloto_fb_ret_conversion-rmkt-ret_acumulado",
-      3446544.0
+      3446552.0
      ],
      [
       "tiktok",
       "1856779037881585",
       "adcom_baloto_tiktok_acq_conversion-registros",
-      3069177.27
+      3078861.11
      ],
      [
       "meta",
       "120217605484200680",
       "adcom_baloto_fb_ret_conversion-rmkt-ret_acumulado",
-      2248174.0
+      2248907.0
      ],
      [
       "meta",
       "120223284865130680",
       "adcom_baloto_fb_acq_meta_conversion-acq_influencers_meta",
-      941281.0
+      943222.0
      ],
      [
       "tiktok",
       "1868190541111394",
       "adcom_miloto_tiktok_ret_conversion-rmkt-ret_miloto",
-      872247.01
+      875065.62
      ],
      [
       "tiktok",
       "1879410124717122",
       "adcom_baloto_tiktok_ret_conversion-rmkt-ret_acumulado",
-      781966.92
+      785124.64
      ],
      [
       "tiktok",
       "1883494424293425",
       "adcom_baloto_tiktok_awa_videoviews_videos-onj",
-      23148.74
+      24491.96
      ],
      [
       "tiktok",
@@ -1621,7 +1621,7 @@ window.SPEND_DATA = {
       "meta",
       "120247968281870680",
       "adcom_baloto_fb_awa_alcance_recordaciondemarca",
-      16363.0
+      17504.0
      ]
     ]
    }
@@ -1770,7 +1770,7 @@ window.SPEND_DATA = {
      "tiktok": 3790.8
     },
     "2026-12": {
-     "meta": 1358.3,
+     "meta": 1366.91,
      "tiktok": 0.0
     }
    },
@@ -1936,43 +1936,43 @@ window.SPEND_DATA = {
       "meta",
       "120248207748350656",
       "adcom_megaloto_fb_conv_meta_one-activos",
-      587.06
+      591.03
      ],
      [
       "meta",
       "120248282497530656",
       "adcom_megaloto_fb_conv_meta_riesgo",
-      236.98
+      238.13
      ],
      [
       "meta",
       "120248282625860656",
       "adcom_megaloto_fb_conv_meta_nuevos",
-      205.39
+      207.13
      ],
      [
       "meta",
       "120248207356750656",
       "adcom_megaloto_fb_conv_meta_cons-meta",
-      146.91
+      148.11
      ],
      [
       "meta",
       "120248149964340656",
       "adcom_megaloto_fb_awa_meta_videoviews-awa",
-      94.1
+      94.43
      ],
      [
       "meta",
       "120248207032060656",
       "adcom_megaloto_fb_awa_meta_trafico-awa",
-      50.84
+      50.94
      ],
      [
       "meta",
       "120248168705980656",
       "adcom_megaloto_fb_awa_meta_interaccion_rrss",
-      37.02
+      37.14
      ]
     ]
    }
@@ -2001,8 +2001,9 @@ window.SPEND_DATA = {
      "google": 3000000
     },
     "2026-12": {
-     "total": 12320000,
-     "meta": 12320000
+     "total": 20000000,
+     "meta": 18320000,
+     "google": 1680000
     }
    },
    "notes": [
@@ -2074,8 +2075,8 @@ window.SPEND_DATA = {
      "google": 2789298.99
     },
     "2026-12": {
-     "meta": 1091100.0,
-     "google": 84917.91
+     "meta": 1102186.0,
+     "google": 86089.13
     }
    },
    "campaigns": {
@@ -2456,31 +2457,31 @@ window.SPEND_DATA = {
       "meta",
       "120228286141930336",
       "4. Adcom - Campaña Conversiones  - Solicitud credito",
-      767211.0
+      775189.0
      ],
      [
       "meta",
       "120227756872800336",
       "3. Adcom - Campaña Conversiones  - Inicio inscripción",
-      229143.0
+      231464.0
      ],
      [
       "meta",
       "120250296514630336",
       "7. Adcom - Remarketing CRM - Solicitud credito",
-      94746.0
+      95533.0
      ],
      [
       "google",
       "24454543402",
       "adcom_ris_gg_acq_search_solicitud-credito",
-      44855.0
+      45756.0
      ],
      [
       "google",
       "24469456462",
       "adcom_ris_gg_acq_dgen_gmail_solicitud-credito",
-      40062.91
+      40333.13
      ]
     ]
    }
@@ -3174,8 +3175,8 @@ window.SPEND_DATA = {
      "google": 9148752.39
     },
     "2026-12": {
-     "meta": 831016.0,
-     "google": 562747.89
+     "meta": 832444.0,
+     "google": 563192.89
     }
    },
    "campaigns": {
@@ -8608,7 +8609,7 @@ window.SPEND_DATA = {
       "meta",
       "120254866291280332",
       "1.9.10 MarketingDigital_Carrusel_Meta_UPB Virtual - Nivelación 24-11",
-      119068.0
+      119350.0
      ],
      [
       "google",
@@ -8620,19 +8621,19 @@ window.SPEND_DATA = {
       "meta",
       "120254914369610332",
       "UPB VIRTUAL - EVENTO -Tecnología en Animación Digital - 11 Diciembre",
-      59880.0
+      60197.0
      ],
      [
       "meta",
       "120253979745830332",
       "2.1 Pregrado_Educación_Carrusel_Meta_UPB Virtual",
-      58467.0
+      58562.0
      ],
      [
       "meta",
       "120254071417230332",
       "2.2 Pregrado_Diseño_Carrusel_Meta_UPB Virtual",
-      57173.0
+      57240.0
      ],
      [
       "meta",
@@ -8644,43 +8645,43 @@ window.SPEND_DATA = {
       "meta",
       "120219736168600332",
       "1.9.9 Diseño_Carrusel_Meta_UPB Virtual",
-      44419.0
+      44437.0
      ],
      [
       "meta",
       "120212703113980332",
       "1.2. Administración&Gerencia_nucleo-administracion-Carrusel_Meta_UPB Virtual",
-      44289.0
+      44315.0
      ],
      [
       "meta",
       "120213974189200332",
       "1.7 SistemasInformática_Carrusel_Meta_UPB Virtual",
-      42444.0
+      42493.0
      ],
      [
       "meta",
       "120209099884890332",
       "1.8 DesarrolloSocial&Territorio_Carrusel_Meta_UPB Virtual",
-      42126.0
+      42308.0
      ],
      [
       "meta",
       "120219734594150332",
       "1.6 Filosofía&Literatura_Carrusel_Meta_UPB Virtual",
-      38655.0
+      38692.0
      ],
      [
       "meta",
       "120211611361570332",
       "1.9.1 GestiónHumana_Carrusel_Meta_UPB Virtual",
-      38082.0
+      38124.0
      ],
      [
       "meta",
       "120254073366310332",
       "2.3 Especializacion Educacion para profesionales de la salud_Carrusel_Meta_UPB Virtual",
-      31332.0
+      31398.0
      ],
      [
       "google",
@@ -8698,25 +8699,25 @@ window.SPEND_DATA = {
       "meta",
       "120213974635030332",
       "1.3. Comunicación_Carrusel_Meta_UPB Virtual",
-      27508.0
+      27511.0
      ],
      [
       "meta",
       "120213974538370332",
       "1.1. PosgradosProyectos_Carrusel_Meta_UPB Virtual",
-      26288.0
+      26329.0
      ],
      [
       "meta",
       "120213973594440332",
       "1.4. Educación_Carrusel_Meta_UPB Virtual",
-      25959.0
+      26045.0
      ],
      [
       "meta",
       "120211611361560332",
       "1.9 Derecho_Carrusel_Meta_UPB Virtual",
-      25897.0
+      25934.0
      ],
      [
       "google",
@@ -8758,7 +8759,7 @@ window.SPEND_DATA = {
       "meta",
       "120253960941410332",
       "1.9.8 Maestria energias renovables para la transicion energetica_Meta_UPB Virtual",
-      17764.0
+      17836.0
      ],
      [
       "google",
@@ -8812,7 +8813,7 @@ window.SPEND_DATA = {
       "google",
       "12657964231",
       "1. Campaña General UPB Virtual",
-      14934.59
+      15315.59
      ],
      [
       "google",
@@ -8881,22 +8882,22 @@ window.SPEND_DATA = {
       13320.0
      ],
      [
+      "google",
+      "22380311486",
+      "1.25 Maestría Filosofía",
+      13317.22
+     ],
+     [
       "meta",
       "120211419503660332",
       "1.9.3 IngenieríaSoftware_Post_Meta_UPB Virtual",
-      13305.0
+      13313.0
      ],
      [
       "google",
       "21585600405",
       "1.14  MBA en Administración",
       13278.86
-     ],
-     [
-      "google",
-      "22380311486",
-      "1.25 Maestría Filosofía",
-      13253.22
      ],
      [
       "google",
@@ -9067,9 +9068,9 @@ window.SPEND_DATA = {
      "tiktok": 1439380.24
     },
     "2026-12": {
-     "meta": 5500581.0,
-     "google": 4913729.92,
-     "tiktok": 427484.68
+     "meta": 5533870.0,
+     "google": 4910047.17,
+     "tiktok": 428320.36
     }
    },
    "campaigns": {
@@ -11440,19 +11441,19 @@ window.SPEND_DATA = {
       "meta",
       "120251064449540043",
       "adcom_ucorpas_fb_acq_landing-video_meta_pregrado-medicina-2027-1",
-      1407225.0
+      1414830.0
      ],
      [
       "google",
       "21334639191",
       "adcom_ucorpas_gg_acq_search_pregrado-medicina-2027-1",
-      1322281.91
+      1327020.91
      ],
      [
       "meta",
       "120226861113850043",
       "adcom_ucorpas_fb_acq_landing_meta_pregrado-medicina-2027-1",
-      1223046.0
+      1232244.0
      ],
      [
       "google",
@@ -11464,25 +11465,25 @@ window.SPEND_DATA = {
       "meta",
       "120251118040700043",
       "adcom_ucorpas_fb_acq_landing-quiz_meta_pregrado-medicina-2027-1",
-      679924.0
+      683953.0
      ],
      [
       "google",
       "20856311024",
       "adcom_ucorpas_gg_acq_search_pregrado-lic-lenguas-extranjeras-2027-1",
-      500651.95
+      494962.95
      ],
      [
       "meta",
       "120251120987080043",
       "adcom_ucorpas_fb_acq_landing_meta_general-pregrados-2027-1",
-      444990.0
+      447835.0
      ],
      [
       "google",
       "20856311021",
       "adcom_ucorpas_gg_acq_search_pregrado-musica-2027-1",
-      328171.52
+      323056.52
      ],
      [
       "google",
@@ -11494,13 +11495,13 @@ window.SPEND_DATA = {
       "meta",
       "120251586437370043",
       "adcom_ucorpas_fb_acq_landing_meta_pregrado-medicina-nacional-2027-1",
-      274704.0
+      276057.0
      ],
      [
       "meta",
       "120251387069350043",
       "adcom_ucorpas_fb_acq_landing_meta_pregrado-enfermeria-2027-1",
-      273662.0
+      274713.0
      ],
      [
       "google",
@@ -11524,19 +11525,19 @@ window.SPEND_DATA = {
       "tiktok",
       "1881022256216081",
       "adcom_ucorpas_tt_awa_tiktok_branding-posgrados-2027-1",
-      213766.77
+      214173.33
      ],
      [
       "tiktok",
       "1881022267537953",
       "adcom_ucorpas_tt_awa_tiktok_branding-pregrados-2027-1",
-      213717.91
+      214147.03
      ],
      [
       "google",
       "20856311027",
       "adcom_ucorpas_gg_acq_search_posgrado-especializacion-epidemiologia-2027-1",
-      201234.34
+      203298.34
      ],
      [
       "google",
@@ -11548,31 +11549,31 @@ window.SPEND_DATA = {
       "meta",
       "120251387086000043",
       "adcom_ucorpas_fb_acq_landing_meta_pregrado-lic-lenguas-extranjeras-2027-1",
-      125287.0
+      126413.0
      ],
      [
       "meta",
       "120251387558360043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-mba-2027-1",
-      123363.0
+      124563.0
      ],
      [
       "meta",
       "120251387092030043",
       "adcom_ucorpas_fb_acq_landing_meta_premedico-2027-1",
-      110722.0
+      111523.0
      ],
      [
       "meta",
       "120251387494790043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-especializacion-tafv-2027-1",
-      107414.0
+      108443.0
      ],
      [
       "meta",
       "120251387073980043",
       "adcom_ucorpas_fb_acq_landing_meta_pregrado-musica-2027-1",
-      103330.0
+      103845.0
      ],
      [
       "google",
@@ -11584,25 +11585,25 @@ window.SPEND_DATA = {
       "meta",
       "120251120989420043",
       "adcom_ucorpas_fb_awa_meta_branding-posgrados-2027-1",
-      101422.0
+      101810.0
      ],
      [
       "google",
       "24395866075",
       "adcom_ucorpas_gg_acq_dgen_branding_posgrados-2027-1",
-      98359.02
+      98616.11
      ],
      [
       "google",
       "24384704856",
       "adcom_ucorpas_gg_acq_dgen_branding_pregrados-2027-1",
-      97459.55
+      97520.71
      ],
      [
       "meta",
       "120251387786750043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-maestria-saludfamiliarycomunitaria-2027-1",
-      75735.0
+      76371.0
      ],
      [
       "meta",
@@ -11620,31 +11621,31 @@ window.SPEND_DATA = {
       "meta",
       "120251387634200043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-especializacion-sgca-2027-1",
-      68853.0
+      69140.0
      ],
      [
       "meta",
       "120251387845410043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-maestria-salud-publica-2027-1",
-      68826.0
+      68976.0
      ],
      [
       "meta",
       "120251387713390043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-maestria-educacion-para-la-salud-2027-1",
-      64671.0
+      64901.0
      ],
      [
       "meta",
       "120251586100760043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-maestria-epidemiologia-2027-1",
-      62358.0
+      62750.0
      ],
      [
       "meta",
       "120251387714570043",
       "adcom_ucorpas_fb_acq_landing_meta_posgrado-especializacion-epidemiologia-2027-1",
-      56478.0
+      56777.0
      ],
      [
       "google",
@@ -11656,7 +11657,7 @@ window.SPEND_DATA = {
       "meta",
       "120251120988640043",
       "adcom_ucorpas_fb_awa_meta_branding-pregrados-2027-1",
-      53816.0
+      53971.0
      ],
      [
       "google",
